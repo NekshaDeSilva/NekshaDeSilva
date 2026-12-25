@@ -1,5 +1,4 @@
-<img width="250" height="250" alt="bf7e9fb3-ba61-4a96-9f34-b4e4c56a3c2b" src="https://github.com/user-attachments/assets/3f90e343-d804-422d-8d0a-25322c303561" />
-
+<img width="200" height="200" alt="744647663-6d48434f-9325-4a6a-8214-5060018e7bf0" src="https://github.com/user-attachments/assets/a87f1ee2-1a59-4f30-9e3d-f7479a137a67" />
 
 # Neksha DeSilva
 
